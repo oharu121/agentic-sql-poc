@@ -72,7 +72,7 @@ def generate_product_sales(area_pl: pd.DataFrame) -> pd.DataFrame:
     # Distribute area revenue across products using fixed weights + per-row noise
     product_weights = {"戸建": 0.45, "マンション": 0.35, "リフォーム": 0.20}
     rows = []
-    for _, row in area_pl.iterrows():
+    for row in area_pl.to_dict("records"):
         for product, weight in product_weights.items():
             w = weight * rng.uniform(0.92, 1.08)
             rows.append({
