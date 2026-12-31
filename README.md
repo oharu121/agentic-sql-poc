@@ -56,7 +56,7 @@ Data is synthetic (generated with a fixed seed). Plan vs. actual differs by Â±5â
 
 ## Local Development
 
-**Prerequisites:** Python 3.11+, [uv](https://docs.astral.sh/uv/), Node 20+, [pnpm](https://pnpm.io), [Ollama](https://ollama.com) (optional, for local LLM)
+**Prerequisites:** Python 3.11+, [uv](https://docs.astral.sh/uv/), Node 22.19+, [pnpm](https://pnpm.io), [Ollama](https://ollama.com) (optional, for local LLM)
 
 ```bash
 # Install all dependencies
